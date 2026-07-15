@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study Coach"
+  short_description: "Build adaptive learning paths and test real understanding"
+  default_prompt: "Use $study to help me learn a new topic through a focused plan and active recall."
